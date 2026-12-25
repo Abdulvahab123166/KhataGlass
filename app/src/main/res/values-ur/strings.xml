@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کھاتہ گلاس</string>
+    <string name="default_book_name">ادھار لین دین</string>
+    <string name="offline_private_badge">100% آف لائن • فون میں محفوظ</string>
+
+    <!-- Navigation -->
+    <string name="nav_ledger">کھاتہ</string>
+    <string name="nav_reports">رپورٹ</string>
+    <string name="nav_settings">سیٹنگز</string>
+
+    <!-- Common -->
+    <string name="ok">ٹھیک ہے</string>
+    <string name="cancel">منسوخ</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="update">اپ ڈیٹ</string>
+    <string name="delete">حذف کریں</string>
+    <string name="apply">لاگو کریں</string>
+    <string name="reset">ری سیٹ</string>
+    <string name="clear">صاف کریں</string>
+    <string name="add">شامل کریں</string>
+    <string name="close">بند کریں</string>
+    <string name="back">واپس</string>
+    <string name="remove">ہٹائیں</string>
+    <string name="call">کال</string>
+    <string name="error_no_app">اس فون پر کوئی مناسب ایپ موجود نہیں ہے۔</string>
+
+    <!-- Parties / Home -->
+    <string name="tab_customers">کسٹمرز</string>
+    <string name="tab_suppliers">سپلائرز</string>
+    <string name="customer">کسٹمر</string>
+    <string name="supplier">سپلائر</string>
+    <string name="you_will_give">آپ دیں گے</string>
+    <string name="you_will_get">آپ لیں گے</string>
+    <string name="settled">حساب برابر</string>
+    <string name="view_reports">رپورٹ اور PDF دیکھیں</string>
+    <string name="search_customer">کسٹمر تلاش کریں</string>
+    <string name="search_supplier">سپلائر تلاش کریں</string>
+    <string name="filters">فلٹر</string>
+    <string name="filters_and_sort">فلٹر اور ترتیب</string>
+    <string name="filter_by_balance">بیلنس کے لحاظ سے</string>
+    <string name="filter_all">سب</string>
+    <string name="sort_by">ترتیب</string>
+    <string name="sort_latest">تازہ لین دین</string>
+    <string name="sort_highest">سب سے زیادہ رقم</string>
+    <string name="sort_name">نام (A–Z)</string>
+    <string name="sort_oldest">پرانا لین دین</string>
+    <string name="add_customer">کسٹمر شامل کریں</string>
+    <string name="add_supplier">سپلائر شامل کریں</string>
+    <string name="edit_party">کھاتہ تبدیل کریں</string>
+    <string name="name_required">پورا نام *</string>
+    <string name="phone_optional">فون نمبر (اختیاری)</string>
+    <string name="address_optional">پتہ / علاقہ (اختیاری)</string>
+    <string name="note_optional">نوٹ (اختیاری)</string>
+    <string name="remind">یاد دہانی</string>
+    <string name="empty_customers_title">ابھی کوئی کسٹمر نہیں</string>
+    <string name="empty_suppliers_title">ابھی کوئی سپلائر نہیں</string>
+    <string name="empty_parties_subtitle">پہلا آف لائن کھاتہ بنانے کے لیے نیچے بٹن دبائیں۔</string>
+    <string name="no_matches_found">کوئی نتیجہ نہیں ملا</string>
+    <string name="try_clearing_filters">تلاش یا فلٹر صاف کر کے دیکھیں۔</string>
+    <string name="delete_party_title">یہ کھاتہ حذف کریں؟</string>
+    <string name="delete_party_message">%1$s اور ان کے تمام لین دین اور رسیدیں مستقل طور پر حذف ہو جائیں گی۔</string>
+
+    <!-- Time -->
+    <string name="time_today">آج</string>
+    <string name="time_yesterday">کل</string>
+    <string name="time_days_ago">%1$d دن پہلے</string>
+    <string name="time_weeks_ago">%1$d ہفتے پہلے</string>
+
+    <!-- Ledger -->
+    <string name="tap_to_edit_details">تفصیل تبدیل کرنے کے لیے ٹیپ کریں</string>
+    <string name="collection_date">وصولی کی تاریخ</string>
+    <string name="set_collection_reminder">یاد دہانی کی تاریخ مقرر کریں</string>
+    <string name="report_pdf">رپورٹ</string>
+    <string name="save_pdf">PDF محفوظ</string>
+    <string name="reminder">یاد دہانی</string>
+    <string name="sms">SMS</string>
+    <string name="col_entries">اندراجات</string>
+    <string name="bal_prefix">بقایا</string>
+    <string name="you_gave_label">آپ نے دیے</string>
+    <string name="you_got_label">آپ نے لیے</string>
+    <string name="you_gave_cta">آپ نے دیے ₹</string>
+    <string name="you_got_cta">آپ نے لیے ₹</string>
+    <string name="no_transactions_yet">ابھی کوئی لین دین نہیں</string>
+    <string name="empty_ledger_hint">پہلی انٹری کے لیے نیچے "آپ نے دیے" یا "آپ نے لیے" دبائیں۔</string>
+    <string name="edit_entry">لین دین میں ترمیم کریں</string>
+    <string name="enter_amount">رقم لکھیں (مثلاً 500 یا 250+150)</string>
+    <string name="new_balance_preview">نیا بیلنس</string>
+    <string name="enter_details_note">تفصیل / نوٹ (اختیاری)</string>
+    <string name="chip_cash">نقد</string>
+    <string name="chip_upi">UPI</string>
+    <string name="chip_goods">سامان</string>
+    <string name="chip_bill">بل</string>
+    <string name="camera">کیمرہ</string>
+    <string name="gallery">گیلری</string>
+    <string name="receipt_attached">رسید کی تصویر منسلک ہے</string>
+    <string name="receipt_preview">رسید دیکھیں</string>
+    <string name="share_receipt">رسید شیئر کریں</string>
+    <string name="save_entry">محفوظ کریں</string>
+    <string name="update_entry">اپ ڈیٹ کریں</string>
+    <string name="select_time">وقت منتخب کریں</string>
+    <string name="delete_entry_title">یہ اندراج حذف کریں؟</string>
+    <string name="delete_entry_message">بقایا رقم خودکار طور پر دوبارہ حساب ہو جائے گی۔</string>
+
+    <!-- Reminder Messages -->
+    <string name="send_reminder">یاد دہانی بھیجیں</string>
+    <string name="reminder_msg_get">السلام علیکم %1$s، %3$s پر آپ کے ذمہ %2$s باقی ہیں۔ براہِ کرم سہولت کے مطابق ادا کر دیں۔ شکریہ۔</string>
+    <string name="reminder_msg_give">السلام علیکم %1$s، %3$s پر مجھے آپ کو %2$s ادا کرنے ہیں۔ شکریہ۔</string>
+    <string name="reminder_msg_settled">السلام علیکم %1$s، %2$s پر ہمارا حساب برابر ہے (₹ 0)۔ شکریہ۔</string>
+
+    <!-- Reports & PDF -->
+    <string name="overall_position">کل خالص بیلنس</string>
+    <string name="net_receivable_hint">کل خالص رقم جو آپ کو لینی ہے</string>
+    <string name="net_payable_hint">کل خالص رقم جو آپ کو دینی ہے</string>
+    <string name="total_receivable">لینے ہیں</string>
+    <string name="total_payable">دینے ہیں</string>
+    <string name="export_pdf_reports">آف لائن PDF رپورٹس</string>
+    <string name="summary_pdf">خلاصہ PDF</string>
+    <string name="cashbook">کیش بک</string>
+    <string name="cashbook_pdf">کیش بک PDF</string>
+    <string name="period_today">آج</string>
+    <string name="period_week">ہفتہ</string>
+    <string name="period_month">مہینہ</string>
+    <string name="period_all">سب</string>
+    <string name="no_transactions_period">اس مدت میں کوئی لین دین نہیں۔</string>
+    <string name="open_pdf">PDF کھولیں</string>
+    <string name="share_pdf">PDF شیئر کریں</string>
+    <string name="pdf_saved_success">PDF کامیابی سے محفوظ ہو گیا</string>
+    <string name="pdf_error">PDF رپورٹ تیار نہ ہو سکی۔</string>
+    <string name="pdf_footer_offline">KhataGlass سے آف لائن تیار کردہ • نجی مقامی کھاتہ</string>
+    <string name="pdf_page_number">صفحہ %1$d</string>
+    <string name="pdf_generated_on">تاریخ: %1$s</string>
+    <string name="pdf_col_date">تاریخ</string>
+    <string name="pdf_col_details">تفصیل</string>
+    <string name="pdf_col_balance">بقایا</string>
+    <string name="pdf_col_party">نام</string>
+    <string name="pdf_col_type">قسم</string>
+    <string name="pdf_total_gave">کل دیے</string>
+    <string name="pdf_total_got">کل لیے</string>
+    <string name="pdf_receipt_attached">رسید منسلک</string>
+    <string name="pdf_summary_title">کھاتہ خلاصہ</string>
+    <string name="pdf_cashbook_title">کیش بک رپورٹ</string>
+
+    <!-- Settings -->
+    <string name="khata_book_name">کھاتہ بک کا نام</string>
+    <string name="appearance">تھیم / انداز</string>
+    <string name="theme_light">لائٹ</string>
+    <string name="theme_dark">ڈارک</string>
+    <string name="theme_system">آٹو</string>
+    <string name="language">زبان</string>
+    <string name="security_and_lock">سکیورٹی اور ایپ لاک</string>
+    <string name="app_pin_lock">4 ہندسوں کا PIN لاک</string>
+    <string name="pin_enabled_hint">ایپ کھولنے پر PIN سے محفوظ</string>
+    <string name="pin_disabled_hint">رازداری کے لیے اختیاری لاک</string>
+    <string name="change_pin">PIN تبدیل کریں</string>
+    <string name="biometric_unlock">فنگر پرنٹ / فیس لاک</string>
+    <string name="biometric_hint">فنگر پرنٹ یا چہرے سے ان لاک کریں</string>
+    <string name="biometric_prompt_subtitle">اپنا آف لائن کھاتہ ان لاک کریں</string>
+    <string name="use_pin">PIN استعمال کریں</string>
+    <string name="auto_lock_after">ایپ بند ہونے پر آٹو لاک</string>
+    <string name="lock_now">ابھی لاک کریں</string>
+    <string name="lock_now_option">فوری</string>
+    <string name="lock_1_min">1 منٹ</string>
+    <string name="lock_5_min">5 منٹ</string>
+    <string name="hide_screenshots">اسکرین شاٹ روکیں</string>
+    <string name="hide_screenshots_hint">بیلنس کا اسکرین شاٹ اور پری ویو چھپائیں</string>
+    <string name="local_backup_restore">مقامی بیک اپ اور ری اسٹور</string>
+    <string name="last_backup_at">آخری بیک اپ: %1$s</string>
+    <string name="no_backup_yet">ابھی کوئی بیک اپ نہیں بنایا گیا</string>
+    <string name="backup_includes_receipts">تمام کسٹمرز، لین دین اور رسیدوں کی تصاویر (%1$d KB) ایک آف لائن ZIP فائل میں محفوظ ہوتی ہیں۔</string>
+    <string name="backup_now">بیک اپ</string>
+    <string name="restore">ری اسٹور</string>
+    <string name="backup_success">بیک اپ محفوظ ہو گیا: %1$d کھاتے، %2$d اندراجات، %3$d رسیدیں۔</string>
+    <string name="backup_failed">بیک اپ ناکام رہا۔ کوئی اور جگہ منتخب کریں۔</string>
+    <string name="restore_invalid">غلط یا خراب بیک اپ فائل۔</string>
+    <string name="restore_confirm_title">بیک اپ ری اسٹور کریں؟</string>
+    <string name="restore_confirm_message">موجودہ ڈیٹا اس سے تبدیل ہو جائے گا:\n• %1$d کھاتے\n• %2$d لین دین\n• %3$d رسیدوں کی تصاویر\nتاریخ: %4$s\nتصدیق: %5$s</string>
+    <string name="checksum_ok">تصدیق شدہ (SHA-256)</string>
+    <string name="checksum_warn">انتباہ: چیک سم درست نہیں</string>
+    <string name="restore_success">%1$d کھاتے اور %2$d اندراجات ری اسٹور ہو گئے۔</string>
+    <string name="privacy_promise">100% آف لائن • انٹرنیٹ کی اجازت نہیں • کوئی اشتہار، لاگ ان، ٹریکنگ یا کلاؤڈ نہیں۔</string>
+
+    <!-- PIN Lock -->
+    <string name="pin_enter_title">PIN درج کریں</string>
+    <string name="pin_create_title">4 ہندسوں کا PIN بنائیں</string>
+    <string name="pin_confirm_title">PIN کی تصدیق کریں</string>
+    <string name="pin_disable_title">لاک ختم کرنے کے لیے PIN درج کریں</string>
+    <string name="pin_subtitle">آپ کا ڈیٹا فون میں خفیہ طور پر محفوظ ہے</string>
+    <string name="pin_wrong">غلط PIN۔ باقی کوششیں:</string>
+    <string name="pin_mismatch">PIN یکساں نہیں۔ دوبارہ کوشش کریں۔</string>
+    <string name="pin_locked_seconds">بہت زیادہ غلط کوششیں۔ %1$d سیکنڈ بعد کوشش کریں۔</string>
+    <string name="backspace">مٹائیں</string>
+</resources>

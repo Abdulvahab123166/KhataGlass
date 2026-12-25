@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KhataGlass</string>
+    <string name="default_book_name">My Khata</string>
+    <string name="offline_private_badge">100% Offline • Stored locally</string>
+
+    <!-- Navigation -->
+    <string name="nav_ledger">Ledger</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="apply">Apply</string>
+    <string name="reset">Reset</string>
+    <string name="clear">Clear</string>
+    <string name="add">ADD</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="remove">Remove</string>
+    <string name="call">Call</string>
+    <string name="error_no_app">No compatible app found on this device.</string>
+
+    <!-- Parties / Home -->
+    <string name="tab_customers">Customers</string>
+    <string name="tab_suppliers">Suppliers</string>
+    <string name="customer">Customer</string>
+    <string name="supplier">Supplier</string>
+    <string name="you_will_give">You will give</string>
+    <string name="you_will_get">You will get</string>
+    <string name="settled">Settled</string>
+    <string name="view_reports">View Reports &amp; PDF</string>
+    <string name="search_customer">Search Customer</string>
+    <string name="search_supplier">Search Supplier</string>
+    <string name="filters">Filters</string>
+    <string name="filters_and_sort">Filters &amp; Sort</string>
+    <string name="filter_by_balance">Filter by balance</string>
+    <string name="filter_all">All</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_latest">Latest activity</string>
+    <string name="sort_highest">Highest balance</string>
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="sort_oldest">Oldest activity</string>
+    <string name="add_customer">Add Customer</string>
+    <string name="add_supplier">Add Supplier</string>
+    <string name="edit_party">Edit Party</string>
+    <string name="name_required">Full Name *</string>
+    <string name="phone_optional">Phone number (optional)</string>
+    <string name="address_optional">Address / Area (optional)</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="remind">REMIND</string>
+    <string name="empty_customers_title">No customers yet</string>
+    <string name="empty_suppliers_title">No suppliers yet</string>
+    <string name="empty_parties_subtitle">Tap the button below to create your first offline khata.</string>
+    <string name="no_matches_found">No matching entries</string>
+    <string name="try_clearing_filters">Try clearing your search or filters.</string>
+    <string name="delete_party_title">Delete this account?</string>
+    <string name="delete_party_message">This will permanently remove %1$s along with all their transactions and receipt photos.</string>
+
+    <!-- Time -->
+    <string name="time_today">Today</string>
+    <string name="time_yesterday">Yesterday</string>
+    <string name="time_days_ago">%1$d days ago</string>
+    <string name="time_weeks_ago">%1$d wk ago</string>
+
+    <!-- Ledger -->
+    <string name="tap_to_edit_details">Tap to edit details</string>
+    <string name="collection_date">Due date</string>
+    <string name="set_collection_reminder">Set collection reminder</string>
+    <string name="report_pdf">Report</string>
+    <string name="save_pdf">Save PDF</string>
+    <string name="reminder">Reminder</string>
+    <string name="sms">SMS</string>
+    <string name="col_entries">ENTRIES</string>
+    <string name="bal_prefix">Bal.</string>
+    <string name="you_gave_label">YOU GAVE</string>
+    <string name="you_got_label">YOU GOT</string>
+    <string name="you_gave_cta">YOU GAVE ₹</string>
+    <string name="you_got_cta">YOU GOT ₹</string>
+    <string name="no_transactions_yet">No transactions yet</string>
+    <string name="empty_ledger_hint">Use You Gave or You Got below to record your first entry.</string>
+    <string name="edit_entry">Edit Transaction</string>
+    <string name="enter_amount">Enter amount (e.g. 500 or 250+150)</string>
+    <string name="new_balance_preview">Updated balance</string>
+    <string name="enter_details_note">Details / note (optional)</string>
+    <string name="chip_cash">Cash</string>
+    <string name="chip_upi">UPI</string>
+    <string name="chip_goods">Goods</string>
+    <string name="chip_bill">Bill</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="receipt_attached">Receipt photo attached</string>
+    <string name="receipt_preview">Receipt preview</string>
+    <string name="share_receipt">Share receipt</string>
+    <string name="save_entry">Save Entry</string>
+    <string name="update_entry">Update Entry</string>
+    <string name="select_time">Select time</string>
+    <string name="delete_entry_title">Delete this entry?</string>
+    <string name="delete_entry_message">Running balances will be recalculated automatically.</string>
+
+    <!-- Reminder Messages -->
+    <string name="send_reminder">Send Reminder</string>
+    <string name="reminder_msg_get">Assalam-o-Alaikum / Namaste %1$s, your pending balance is %2$s (to pay) at %3$s. Please settle at your convenience. Thank you.</string>
+    <string name="reminder_msg_give">Assalam-o-Alaikum / Namaste %1$s, I have a pending payable of %2$s to you at %3$s. Thank you.</string>
+    <string name="reminder_msg_settled">Assalam-o-Alaikum / Namaste %1$s, our account at %2$s is currently settled (₹ 0). Thank you.</string>
+
+    <!-- Reports & PDF -->
+    <string name="overall_position">Overall Net Balance</string>
+    <string name="net_receivable_hint">Total net amount you will get</string>
+    <string name="net_payable_hint">Total net amount you will give</string>
+    <string name="total_receivable">Receivable</string>
+    <string name="total_payable">Payable</string>
+    <string name="export_pdf_reports">Offline PDF Reports</string>
+    <string name="summary_pdf">Summary PDF</string>
+    <string name="cashbook">Cashbook</string>
+    <string name="cashbook_pdf">Cashbook PDF</string>
+    <string name="period_today">Today</string>
+    <string name="period_week">Week</string>
+    <string name="period_month">Month</string>
+    <string name="period_all">All</string>
+    <string name="no_transactions_period">No transactions in this period.</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="pdf_saved_success">PDF saved successfully</string>
+    <string name="pdf_error">Could not generate PDF report.</string>
+    <string name="pdf_footer_offline">Generated offline by KhataGlass • Private local ledger</string>
+    <string name="pdf_page_number">Page %1$d</string>
+    <string name="pdf_generated_on">Generated: %1$s</string>
+    <string name="pdf_col_date">Date</string>
+    <string name="pdf_col_details">Details</string>
+    <string name="pdf_col_balance">Balance</string>
+    <string name="pdf_col_party">Party</string>
+    <string name="pdf_col_type">Type</string>
+    <string name="pdf_total_gave">Total You Gave</string>
+    <string name="pdf_total_got">Total You Got</string>
+    <string name="pdf_receipt_attached">Receipt attached</string>
+    <string name="pdf_summary_title">Business Summary</string>
+    <string name="pdf_cashbook_title">Cashbook Report</string>
+
+    <!-- Settings -->
+    <string name="khata_book_name">Khata Book Name</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">Auto</string>
+    <string name="language">Language</string>
+    <string name="security_and_lock">Security &amp; App Lock</string>
+    <string name="app_pin_lock">4-Digit PIN Lock</string>
+    <string name="pin_enabled_hint">Protected on launch and resume</string>
+    <string name="pin_disabled_hint">Optional local lock for privacy</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="biometric_unlock">Biometric Unlock</string>
+    <string name="biometric_hint">Use fingerprint or face to unlock</string>
+    <string name="biometric_prompt_subtitle">Unlock your offline Khata book</string>
+    <string name="use_pin">Use PIN</string>
+    <string name="auto_lock_after">Auto-lock after leaving app</string>
+    <string name="lock_now">Lock app</string>
+    <string name="lock_now_option">Instant</string>
+    <string name="lock_1_min">1 min</string>
+    <string name="lock_5_min">5 min</string>
+    <string name="hide_screenshots">Hide in Recents &amp; Block Screenshots</string>
+    <string name="hide_screenshots_hint">Prevents screen capture of your balances</string>
+    <string name="local_backup_restore">Local Backup &amp; Restore</string>
+    <string name="last_backup_at">Last backup: %1$s</string>
+    <string name="no_backup_yet">No backup created yet</string>
+    <string name="backup_includes_receipts">Saves customers, transactions, and all receipt photos (%1$d KB) to a single offline ZIP file.</string>
+    <string name="backup_now">Backup</string>
+    <string name="restore">Restore</string>
+    <string name="backup_success">Backup saved: %1$d parties, %2$d entries, %3$d receipts.</string>
+    <string name="backup_failed">Backup failed. Please try another location.</string>
+    <string name="restore_invalid">Invalid or corrupted backup file.</string>
+    <string name="restore_confirm_title">Restore from backup?</string>
+    <string name="restore_confirm_message">This will replace current data with:\n• %1$d parties\n• %2$d transactions\n• %3$d receipt photos\nDate: %4$s\nIntegrity: %5$s</string>
+    <string name="checksum_ok">Verified (SHA-256)</string>
+    <string name="checksum_warn">Warning: checksum mismatch</string>
+    <string name="restore_success">Restored %1$d parties and %2$d entries.</string>
+    <string name="privacy_promise">100% offline • No internet permission • No ads, login, tracking, or cloud storage.</string>
+
+    <!-- PIN Lock -->
+    <string name="pin_enter_title">Enter PIN</string>
+    <string name="pin_create_title">Create 4-Digit PIN</string>
+    <string name="pin_confirm_title">Confirm PIN</string>
+    <string name="pin_disable_title">Enter PIN to Disable</string>
+    <string name="pin_subtitle">Your data stays encrypted locally</string>
+    <string name="pin_wrong">Incorrect PIN. Attempts left:</string>
+    <string name="pin_mismatch">PINs did not match. Try again.</string>
+    <string name="pin_locked_seconds">Too many attempts. Try again in %1$ds.</string>
+    <string name="backspace">Backspace</string>
+</resources>

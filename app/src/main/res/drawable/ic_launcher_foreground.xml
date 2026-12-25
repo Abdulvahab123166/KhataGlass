@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Frosted back card -->
+    <path
+        android:pathData="M34,26 L70,26 C74.4,26 78,29.6 78,34 L78,74 C78,78.4 74.4,82 70,82 L34,82 C29.6,82 26,78.4 26,74 L26,34 C26,29.6 29.6,26 34,26 Z"
+        android:fillColor="#38FFFFFF" />
+    <!-- Main glass ledger book -->
+    <path
+        android:pathData="M36,30 L72,30 C76.4,30 80,33.6 80,38 L80,72 C80,76.4 76.4,80 72,80 L36,80 C31.6,80 28,76.4 28,72 L28,38 C28,33.6 31.6,30 36,30 Z"
+        android:fillColor="#EBF5FF"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Spine -->
+    <path
+        android:pathData="M36,30 L40,30 L40,80 L36,80 C31.6,80 28,76.4 28,72 L28,38 C28,33.6 31.6,30 36,30 Z"
+        android:fillColor="#FF2563EB" />
+    <!-- Rupee symbol (₹) -->
+    <path
+        android:pathData="M49,43 L70,43 M49,50 L70,50 M54,43 C62,43 64,47 64,51 C64,55 60,58 53,58 L50,58 L65,70"
+        android:fillColor="#00000000"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#FF0F172A" />
+</vector>

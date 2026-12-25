@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">खाताग्लास</string>
+    <string name="default_book_name">मेरा खाता</string>
+    <string name="offline_private_badge">100% ऑफ़लाइन • फ़ोन में सुरक्षित</string>
+
+    <!-- Navigation -->
+    <string name="nav_ledger">खाता</string>
+    <string name="nav_reports">रिपोर्ट</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Common -->
+    <string name="ok">ठीक है</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सेव करें</string>
+    <string name="update">अपडेट करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="apply">लागू करें</string>
+    <string name="reset">रीसेट</string>
+    <string name="clear">हटाएं</string>
+    <string name="add">जोड़ें</string>
+    <string name="close">बंद करें</string>
+    <string name="back">पीछे</string>
+    <string name="remove">हटाएं</string>
+    <string name="call">कॉल</string>
+    <string name="error_no_app">इस फ़ोन पर कोई उपयुक्त ऐप नहीं मिला।</string>
+
+    <!-- Parties / Home -->
+    <string name="tab_customers">ग्राहक</string>
+    <string name="tab_suppliers">सप्लायर</string>
+    <string name="customer">ग्राहक</string>
+    <string name="supplier">सप्लायर</string>
+    <string name="you_will_give">आप देंगे</string>
+    <string name="you_will_get">आप पाएंगे</string>
+    <string name="settled">हिसाब चुकता</string>
+    <string name="view_reports">रिपोर्ट और PDF देखें</string>
+    <string name="search_customer">ग्राहक खोजें</string>
+    <string name="search_supplier">सप्लायर खोजें</string>
+    <string name="filters">फ़िल्टर</string>
+    <string name="filters_and_sort">फ़िल्टर और क्रम</string>
+    <string name="filter_by_balance">बैलेंस के अनुसार</string>
+    <string name="filter_all">सभी</string>
+    <string name="sort_by">क्रम</string>
+    <string name="sort_latest">हाल का लेन-देन</string>
+    <string name="sort_highest">सबसे अधिक बाकी</string>
+    <string name="sort_name">नाम (A–Z)</string>
+    <string name="sort_oldest">सबसे पुराना</string>
+    <string name="add_customer">ग्राहक जोड़ें</string>
+    <string name="add_supplier">सप्लायर जोड़ें</string>
+    <string name="edit_party">खाता संपादित करें</string>
+    <string name="name_required">पूरा नाम *</string>
+    <string name="phone_optional">फ़ोन नंबर (वैकल्पिक)</string>
+    <string name="address_optional">पता / क्षेत्र (वैकल्पिक)</string>
+    <string name="note_optional">नोट (वैकल्पिक)</string>
+    <string name="remind">रिमाइंडर</string>
+    <string name="empty_customers_title">अभी कोई ग्राहक नहीं</string>
+    <string name="empty_suppliers_title">अभी कोई सप्लायर नहीं</string>
+    <string name="empty_parties_subtitle">पहला ऑफ़लाइन खाता बनाने के लिए नीचे बटन दबाएं।</string>
+    <string name="no_matches_found">कोई परिणाम नहीं मिला</string>
+    <string name="try_clearing_filters">खोज या फ़िल्टर हटाकर देखें।</string>
+    <string name="delete_party_title">यह खाता हटाएं?</string>
+    <string name="delete_party_message">%1$s और उनके सभी लेन-देन व रसीदें स्थायी रूप से हट जाएंगी।</string>
+
+    <!-- Time -->
+    <string name="time_today">आज</string>
+    <string name="time_yesterday">कल</string>
+    <string name="time_days_ago">%1$d दिन पहले</string>
+    <string name="time_weeks_ago">%1$d सप्ताह पहले</string>
+
+    <!-- Ledger -->
+    <string name="tap_to_edit_details">विवरण बदलने के लिए टैप करें</string>
+    <string name="collection_date">तगादा तारीख</string>
+    <string name="set_collection_reminder">पेमेंट रिमाइंडर तारीख चुनें</string>
+    <string name="report_pdf">रिपोर्ट</string>
+    <string name="save_pdf">PDF सेव</string>
+    <string name="reminder">रिमाइंडर</string>
+    <string name="sms">SMS</string>
+    <string name="col_entries">एंट्री</string>
+    <string name="bal_prefix">बाकी</string>
+    <string name="you_gave_label">आपने दिए</string>
+    <string name="you_got_label">आपको मिले</string>
+    <string name="you_gave_cta">आपने दिए ₹</string>
+    <string name="you_got_cta">आपको मिले ₹</string>
+    <string name="no_transactions_yet">अभी कोई लेन-देन नहीं</string>
+    <string name="empty_ledger_hint">पहली एंट्री के लिए नीचे "आपने दिए" या "आपको मिले" दबाएं।</string>
+    <string name="edit_entry">लेन-देन संपादित करें</string>
+    <string name="enter_amount">राशि लिखें (जैसे 500 या 250+150)</string>
+    <string name="new_balance_preview">नया बैलेंस</string>
+    <string name="enter_details_note">विवरण / नोट (वैकल्पिक)</string>
+    <string name="chip_cash">नकद</string>
+    <string name="chip_upi">UPI</string>
+    <string name="chip_goods">माल</string>
+    <string name="chip_bill">बिल</string>
+    <string name="camera">कैमरा</string>
+    <string name="gallery">गैलरी</string>
+    <string name="receipt_attached">रसीद फ़ोटो जुड़ी है</string>
+    <string name="receipt_preview">रसीद देखें</string>
+    <string name="share_receipt">रसीद शेयर करें</string>
+    <string name="save_entry">एंट्री सेव करें</string>
+    <string name="update_entry">एंट्री अपडेट करें</string>
+    <string name="select_time">समय चुनें</string>
+    <string name="delete_entry_title">यह एंट्री हटाएं?</string>
+    <string name="delete_entry_message">बैलेंस अपने-आप दोबारा गणना हो जाएगा।</string>
+
+    <!-- Reminder Messages -->
+    <string name="send_reminder">रिमाइंडर भेजें</string>
+    <string name="reminder_msg_get">नमस्ते %1$s, %3$s पर आपका बकाया %2$s है। कृपया सुविधा अनुसार भुगतान करें। धन्यवाद।</string>
+    <string name="reminder_msg_give">नमस्ते %1$s, %3$s पर मुझे आपको %2$s देने हैं। धन्यवाद।</string>
+    <string name="reminder_msg_settled">नमस्ते %1$s, %2$s पर हमारा हिसाब चुकता है (₹ 0)। धन्यवाद।</string>
+
+    <!-- Reports & PDF -->
+    <string name="overall_position">कुल शुद्ध बैलेंस</string>
+    <string name="net_receivable_hint">कुल शुद्ध राशि जो आपको मिलेगी</string>
+    <string name="net_payable_hint">कुल शुद्ध राशि जो आपको देनी है</string>
+    <string name="total_receivable">लेना बाकी</string>
+    <string name="total_payable">देना बाकी</string>
+    <string name="export_pdf_reports">ऑफ़लाइन PDF रिपोर्ट</string>
+    <string name="summary_pdf">सारांश PDF</string>
+    <string name="cashbook">कैशबुक</string>
+    <string name="cashbook_pdf">कैशबुक PDF</string>
+    <string name="period_today">आज</string>
+    <string name="period_week">सप्ताह</string>
+    <string name="period_month">महीना</string>
+    <string name="period_all">सभी</string>
+    <string name="no_transactions_period">इस अवधि में कोई लेन-देन नहीं।</string>
+    <string name="open_pdf">PDF खोलें</string>
+    <string name="share_pdf">PDF शेयर करें</string>
+    <string name="pdf_saved_success">PDF सफलतापूर्वक सेव हुआ</string>
+    <string name="pdf_error">PDF रिपोर्ट नहीं बन सकी।</string>
+    <string name="pdf_footer_offline">KhataGlass द्वारा ऑफ़लाइन निर्मित • निजी स्थानीय खाता</string>
+    <string name="pdf_page_number">पृष्ठ %1$d</string>
+    <string name="pdf_generated_on">दिनांक: %1$s</string>
+    <string name="pdf_col_date">तारीख</string>
+    <string name="pdf_col_details">विवरण</string>
+    <string name="pdf_col_balance">बैलेंस</string>
+    <string name="pdf_col_party">नाम</string>
+    <string name="pdf_col_type">प्रकार</string>
+    <string name="pdf_total_gave">कुल दिए</string>
+    <string name="pdf_total_got">कुल मिले</string>
+    <string name="pdf_receipt_attached">रसीद संलग्न</string>
+    <string name="pdf_summary_title">खाता सारांश</string>
+    <string name="pdf_cashbook_title">कैशबुक रिपोर्ट</string>
+
+    <!-- Settings -->
+    <string name="khata_book_name">खाता बुक का नाम</string>
+    <string name="appearance">थीम / रूप</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_system">ऑटो</string>
+    <string name="language">भाषा</string>
+    <string name="security_and_lock">सुरक्षा और ऐप लॉक</string>
+    <string name="app_pin_lock">4-अंकों का PIN लॉक</string>
+    <string name="pin_enabled_hint">ऐप खोलने पर PIN से सुरक्षित</string>
+    <string name="pin_disabled_hint">गोपनीयता के लिए वैकल्पिक लॉक</string>
+    <string name="change_pin">PIN बदलें</string>
+    <string name="biometric_unlock">फ़िंगरप्रिंट / फ़ेस लॉक</string>
+    <string name="biometric_hint">फ़िंगरप्रिंट या चेहरे से अनलॉक करें</string>
+    <string name="biometric_prompt_subtitle">अपना ऑफ़लाइन खाता अनलॉक करें</string>
+    <string name="use_pin">PIN इस्तेमाल करें</string>
+    <string name="auto_lock_after">ऐप छोड़ने पर ऑटो-लॉक</string>
+    <string name="lock_now">अभी लॉक करें</string>
+    <string name="lock_now_option">तुरंत</string>
+    <string name="lock_1_min">1 मिनट</string>
+    <string name="lock_5_min">5 मिनट</string>
+    <string name="hide_screenshots">स्क्रीनशॉट रोकें</string>
+    <string name="hide_screenshots_hint">बैलेंस का स्क्रीनशॉट और प्रीव्यू छिपाएं</string>
+    <string name="local_backup_restore">लोकल बैकअप और रीस्टोर</string>
+    <string name="last_backup_at">पिछला बैकअप: %1$s</string>
+    <string name="no_backup_yet">अभी कोई बैकअप नहीं बना</string>
+    <string name="backup_includes_receipts">सभी ग्राहक, लेन-देन और रसीद फ़ोटो (%1$d KB) एक ऑफ़लाइन ZIP फ़ाइल में सेव होते हैं।</string>
+    <string name="backup_now">बैकअप</string>
+    <string name="restore">रीस्टोर</string>
+    <string name="backup_success">बैकअप सेव हुआ: %1$d खाते, %2$d एंट्री, %3$d रसीदें।</string>
+    <string name="backup_failed">बैकअप विफल रहा। कृपया दूसरी जगह चुनें।</string>
+    <string name="restore_invalid">गलत या खराब बैकअप फ़ाइल।</string>
+    <string name="restore_confirm_title">बैकअप रीस्टोर करें?</string>
+    <string name="restore_confirm_message">मौजूदा डेटा इससे बदल दिया जाएगा:\n• %1$d खाते\n• %2$d लेन-देन\n• %3$d रसीद फ़ोटो\nतारीख: %4$s\nजांच: %5$s</string>
+    <string name="checksum_ok">सत्यापित (SHA-256)</string>
+    <string name="checksum_warn">चेतावनी: फ़ाइल चेकसम मेल नहीं खाया</string>
+    <string name="restore_success">%1$d खाते और %2$d एंट्री रीस्टोर हुईं।</string>
+    <string name="privacy_promise">100% ऑफ़लाइन • कोई इंटरनेट अनुमति नहीं • कोई विज्ञापन, लॉगिन, ट्रैकिंग या क्लाउड नहीं।</string>
+
+    <!-- PIN Lock -->
+    <string name="pin_enter_title">PIN डालें</string>
+    <string name="pin_create_title">4-अंकों का PIN बनाएं</string>
+    <string name="pin_confirm_title">PIN की पुष्टि करें</string>
+    <string name="pin_disable_title">लॉक हटाने के लिए PIN डालें</string>
+    <string name="pin_subtitle">आपका डेटा फ़ोन में एन्क्रिप्टेड है</string>
+    <string name="pin_wrong">गलत PIN। बचे प्रयास:</string>
+    <string name="pin_mismatch">PIN मेल नहीं खाया। दोबारा कोशिश करें।</string>
+    <string name="pin_locked_seconds">बहुत बार गलत प्रयास। %1$d सेकंड बाद कोशिश करें।</string>
+    <string name="backspace">मिटाएं</string>
+</resources>
